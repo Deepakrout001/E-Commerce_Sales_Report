@@ -56,6 +56,9 @@ Created a dedicated KPI worksheet to summarize important business metrics and su
 6. Dashboard Development
 Developed an Excel-based dashboard using Pivot Tables and summarized data to present sales performance and business insights in a visually understandable format.
 
+<img width="1293" height="530" alt="E-commerce sales SS" src="https://github.com/user-attachments/assets/f1ffaa5f-9351-45e9-a6ea-7904746aecf5" />
+
+
 💡 Business Questions Addressed
 - Which product category generates the highest revenue?
 - Which region performs best in terms of sales?
